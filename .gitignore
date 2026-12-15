@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.pytest_cache/
+.databricks/
+# Keep the downloaded CSV out of git if you prefer to fetch at deploy time:
+# data/known_exploited_vulnerabilities.csv

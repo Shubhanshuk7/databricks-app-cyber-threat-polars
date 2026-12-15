@@ -1,0 +1,5 @@
+# Databricks Apps runtime config
+command: ["python", "app.py"]
+env:
+  - name: CYBERDASH_DATA_PATH
+    value: "data/known_exploited_vulnerabilities.csv"

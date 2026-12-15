@@ -1,0 +1,4 @@
+dash>=3.0,<4
+plotly>=5.24
+polars>=1.0
+fastexcel>=0.12   # only needed if you switch the source to .xlsx
